@@ -1,0 +1,87 @@
+# ---- Build dirs (fora da árvore e variantes) ----
+build/
+build-*/
+out/
+bin/
+lib/
+
+# ---- CMake ----
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+Testing/
+CTestTestfile.cmake
+_DartConfiguration.tcl
+
+# ---- Compilação C/C++ ----
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.exp
+*.pdb
+*.ilk
+
+# ---- Debug / Core dumps ----
+*.dSYM/
+core
+*.core
+*.stackdump
+
+# ---- Logs / temporários ----
+*.log
+*.tmp
+*.temp
+*.cache
+*.bak
+*.old
+*.swp
+*.swo
+
+# ---- IDEs / Editores ----
+.vscode/
+.idea/
+*.iml
+*.code-workspace
+*.clangd
+*.clang-tidy
+# (mantenha .clang-format se usar)
+!.clang-format
+
+# ---- SO / Explorer ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Arquivos comprimidos / artefatos avulsos ----
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# ---- Caso alguém faça build in-tree por engano ----
+src/**/CMakeFiles/
+src/**/CMakeCache.txt
+src/**/cmake_install.cmake
+src/**/Makefile
+src/**/Testing/
+src/**/CTestTestfile.cmake
+
+# ---- Binários gerados dentro de src (se acontecer) ----
+src/**/kiosk-lens
+src/**/kiosk-lens-serial
+
+# ---- Regras locais/privadas (opcional) ----
+# crie e use .gitignore.local para coisas específicas de dev
+.gitignore.local

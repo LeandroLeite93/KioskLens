@@ -1,0 +1,3 @@
+add_executable(idtech_protocol_tests test_protocol.cpp)
+target_link_libraries(idtech_protocol_tests PRIVATE idtech)
+add_test(NAME idtech_protocol COMMAND idtech_protocol_tests)
