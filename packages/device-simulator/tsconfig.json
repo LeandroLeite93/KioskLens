@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "baseUrl": ".",
+    "paths": { "@kiosklens/capture-core": ["../capture-core/src/index.ts"] }
+  },
+  "include": ["src"],
+  "references": [{ "path": "../capture-core" }]
+}

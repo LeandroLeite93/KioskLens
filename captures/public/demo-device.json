@@ -1,0 +1,41 @@
+{
+    "schemaVersion":  "1.0",
+    "sessionId":  "demo-session",
+    "startedAt":  "2026-07-20T00:00:00.000Z",
+    "device":  {
+                   "model":  "Kiosk IV",
+                   "family":  "Kiosk IV / NEO 2",
+                   "vid":  "0ACD",
+                   "pid":  "4480",
+                   "serialNumber":  "XXXXXXXXXXXX4821",
+                   "ksn":  "FFFF987654******3210",
+                   "firmware":  "Kiosk IV V1.30.152"
+               },
+    "entries":  [
+                    {
+                        "timestamp":  "2026-07-20T00:00:00.100Z",
+                        "commandName":  "Get Firmware Version",
+                        "command":  "09-03",
+                        "tx":  "0903",
+                        "rx":  "020900034B696F736B2049562056312E33302E313532",
+                        "durationMs":  3.4,
+                        "status":  "success",
+                        "fragmentCount":  1,
+                        "crcValid":  true
+                    }
+                ],
+    "source":  "simulated",
+    "records":  [
+                    {
+                        "timestamp":  "2026-07-20T00:00:00.100Z",
+                        "commandName":  "Get Firmware Version",
+                        "command":  "09-03",
+                        "tx":  "0903",
+                        "rx":  "020900034B696F736B2049562056312E33302E313532",
+                        "durationMs":  3.4,
+                        "status":  "success",
+                        "fragmentCount":  1,
+                        "crcValid":  true
+                    }
+                ]
+}

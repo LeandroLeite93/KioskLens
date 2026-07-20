@@ -1,0 +1,43 @@
+{
+  "name": "kiosklens-studio",
+  "version": "0.1.0",
+  "private": true,
+  "main": "out/main/main.js",
+  "description": "Desktop diagnostics, capture and simulation studio for ID TECH Kiosk IV",
+  "type": "module",
+  "workspaces": ["apps/desktop", "packages/*"],
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty false",
+    "test": "vitest run",
+    "predev": "npm run build",
+    "dev": "npm --workspace apps/desktop run dev",
+    "build:desktop": "npm --workspace apps/desktop run build",
+    "capture": "tsx packages/device-core/src/capture-cli.ts",
+    "benchmark": "tsx packages/device-core/src/benchmark-cli.ts",
+    "inspect": "tsx packages/device-core/src/inspect-cli.ts",
+    "report": "tsx packages/report-generator/src/report-cli.ts"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "node-hid": "^3.4.0",
+    "recharts": "^2.12.7",
+    "zustand": "^4.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "electron": "^33.2.1",
+    "electron-vite": "^2.3.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.16",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8",
+    "tsx": "^4.19.2"
+  }
+}
