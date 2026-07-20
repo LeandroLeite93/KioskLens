@@ -1,0 +1,14 @@
+{
+  "name": "@kiosklens/device-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js", "default": "./dist/index.js" }, "./capture-cli": "./dist/capture-cli.js", "./benchmark-cli": "./dist/benchmark-cli.js", "./inspect-cli": "./dist/inspect-cli.js" },
+  "dependencies": {
+    "@kiosklens/capture-core": "0.1.0",
+    "@kiosklens/neo-protocol": "0.1.0",
+    "node-hid": "^3.0.0"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "@kiosklens/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "out/main/main.js",
+  "scripts": {
+    "dev": "electron-vite dev --config ../../electron.vite.config.ts",
+    "build": "electron-vite build --config ../../electron.vite.config.ts",
+    "preview": "electron-vite preview --config ../../electron.vite.config.ts"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.0",
+    "zustand": "^4.5.4"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.16",
+    "vite": "^5.4.11"
+  }
+}

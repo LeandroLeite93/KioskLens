@@ -1,5 +1,7 @@
 # KioskLens
 
+> A implementação nova do KioskLens Studio está documentada em [docs/studio.md](docs/studio.md).
+
 Validação física atualmente realizada no **Kiosk IV (VID 0ACD, PID 4480)**. Os transports e parsers permanecem genéricos para outras leitoras ID TECH, mas seus resultados devem ser considerados não validados em hardware até serem conferidos com o respectivo modelo.
 
 Diagnóstico somente-leitura para leitoras ID TECH NEO e Kiosk via USB HID ou serial.
@@ -21,6 +23,33 @@ Nenhum comando de gravação, injeção de chave, reboot, limpeza, alteração d
 ## RKI no resumo
 
 O resumo principal separa `Suporte RKI` de `RKI`: o primeiro indica capacidade da famÃ­lia NEO; o segundo sÃ³ Ã© `SIM` quando uma chave DUKPT vÃ¡lida Ã© confirmada pelo leitor. Sem chave, a saÃ­da Ã© `RKI: NAO (nenhuma chave DUKPT detectada)`. Nenhum material criptogrÃ¡fico Ã© exibido ou injetado.
+
+## KioskLens Studio
+
+O Studio Ã© a interface Electron/React para diagnÃ³stico fÃ­sico. O navegador nÃ£o possui acesso ao `node-hid` e exibe apenas o modo sem HID; use a janela Electron para dados reais e dinÃ¢micos.
+
+```bash
+cd "/mnt/c/Users/D&D Tech/Desktop/KioskLens"
+npm install
+npm run typecheck
+npm test
+KIOSKLENS_SOURCE=physical npm run dev
+```
+
+O terminal deve informar `http://localhost:5173` sem trocar para outra porta. Se houver uma instÃ¢ncia antiga, encerre-a antes de iniciar:
+
+```bash
+wsl pkill -f electron
+wsl pkill -f electron-vite
+```
+
+Para validar a mesma leitora diretamente pelo nÃºcleo:
+
+```bash
+npm run inspect -- --vid 0ACD --pid 4480
+```
+
+No Kiosk IV, `81-0C` pode retornar erro mesmo quando existe RKI. Esse modelo utiliza o caminho legado `81-0A` com payload `05`; o KioskLens Studio marca `81-0C` como ignorado quando nÃ£o suportado e confirma RKI somente quando o KSN legado Ã© retornado. CRC vÃ¡lido nÃ£o significa que exista uma chave.
 
 ## Build
 

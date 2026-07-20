@@ -85,3 +85,13 @@ src/**/kiosk-lens-serial
 # ---- Regras locais/privadas (opcional) ----
 # crie e use .gitignore.local para coisas específicas de dev
 .gitignore.local
+
+# KioskLens Studio
+node_modules/
+packages/**/dist/
+*.tsbuildinfo
+captures/private/
+logs/private/
+reports/private/
+captures/*.private.json
+*.hid-session.json
